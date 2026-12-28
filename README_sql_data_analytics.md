@@ -2,7 +2,7 @@
 
 A SQL analytics project that explores a sales dataset and answers business questions about customers, products and sales performance. It moves from basic exploration (what's in the data) to advanced analysis (trends, running totals, performance, segmentation and reporting) using SQL Server.
 
-> Built while following the SQL Data Analytics course by [Data With Baraa](https://www.youtube.com/@DataWithBaraa). All queries in this repository are ones I wrote and ran myself.
+
 
 ---
 
